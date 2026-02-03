@@ -1,0 +1,167 @@
+[
+  {
+    "id": "extron-enerji",
+    "name": "Enerji İçeceği",
+    "brand": "Extron",
+    "package_type": "koli",
+    "package_size": 24,
+    "package_price_tl": 280,
+    "image": "/product/images/extron-enerji.jpg"
+  },
+  {
+    "id": "juss-seftali",
+    "name": "Şeftali Nektarı",
+    "brand": "Juss",
+    "volume": "1 L",
+    "package_type": "koli",
+    "package_size": 12,
+    "package_price_tl": 450,
+    "image": "/product/images/juss-seftali.jpg"
+  },
+  {
+    "id": "sirma-soda",
+    "name": "Karadutlu & Frenk Üzümlü Soda",
+    "brand": "Sırma",
+    "volume": "200 ml",
+    "package_type": "koli",
+    "package_size": 24,
+    "package_price_tl": 250,
+    "image": "/product/images/sirma-soda.jpg"
+  },
+  {
+    "id": "eker-ayran",
+    "name": "Tombul Ayran",
+    "brand": "Eker",
+    "volume": "293 ml",
+    "package_type": "koli",
+    "package_size": 12,
+    "unit_price_tl": 20,
+    "image": "/product/images/eker-ayran.jpg"
+  },
+  {
+    "id": "oslo-kek",
+    "name": "Üzümlü Kek",
+    "brand": "Oslo",
+    "weight": "30 g",
+    "package_type": "paket",
+    "package_size": 24,
+    "package_price_tl": 100,
+    "image": "/product/images/oslo-kek.jpg"
+  },
+  {
+    "id": "sirma-su",
+    "name": "Su",
+    "brand": "Sırma",
+    "volume": "500 ml",
+    "package_type": "paket",
+    "package_size": 12,
+    "package_price_tl": 60,
+    "image": "/product/images/sirma-su.jpg"
+  },
+  {
+    "id": "aysan-salatalik",
+    "name": "Salatalık Turşusu",
+    "brand": "Aysan",
+    "weight": "18 kg",
+    "package_type": "adet",
+    "unit_price_tl": 800,
+    "image": "/product/images/aysan-salatalik.jpg"
+  },
+  {
+    "id": "aysan-biber",
+    "name": "Biber Turşusu",
+    "brand": "Aysan",
+    "weight": "13 kg",
+    "package_type": "adet",
+    "unit_price_tl": 950,
+    "image": "/product/images/aysan-biber.jpg"
+  },
+  {
+    "id": "tac-bulgur",
+    "name": "Pilavlık Bulgur",
+    "brand": "TAÇ",
+    "package_type": "adet",
+    "unit_price_tl": 130,
+    "image": "/product/images/tac-bulgur.jpg"
+  },
+  {
+    "id": "tac-pirinc",
+    "name": "Lüx Baldo Pirinç",
+    "brand": "TAÇ",
+    "weight": "5 kg",
+    "package_type": "adet",
+    "unit_price_tl": 400,
+    "image": "/product/images/tac-pirinc.jpg"
+  },
+  {
+    "id": "demko-salca",
+    "name": "Domates Salçası",
+    "brand": "Demko",
+    "package_type": "koli",
+    "package_size": 24,
+    "unit_price_tl": 65,
+    "image": "/product/images/demko-salca.jpg"
+  },
+  {
+    "id": "flodex-islak",
+    "name": "Islak Havlu",
+    "brand": "Flodex",
+    "package_type": "koli",
+    "package_size": 24,
+    "unit_price_tl": 20,
+    "image": "/product/images/flodex-islak.jpg"
+  },
+  {
+    "id": "flodex-havlu",
+    "name": "Havlu Kağıt",
+    "brand": "Flodex",
+    "package_type": "paket",
+    "package_price_tl": 65,
+    "image": "/product/images/flodex-havlu.jpg"
+  },
+  {
+    "id": "flodex-pecete",
+    "name": "Peçete",
+    "brand": "Flodex",
+    "package_type": "koli",
+    "package_size": 32,
+    "unit_price_tl": 15,
+    "image": "/product/images/flodex-pecete.jpg"
+  },
+  {
+    "id": "burcu-ketcap",
+    "name": "Ketçap",
+    "brand": "Burcu",
+    "package_type": "koli",
+    "package_size": 12,
+    "unit_price_tl": 35,
+    "image": "/product/images/burcu-ketcap.jpg"
+  },
+  {
+    "id": "burcu-kova-ketcap",
+    "name": "Kova Ketçap",
+    "brand": "Burcu",
+    "weight": "9 kg",
+    "package_type": "adet",
+    "unit_price_tl": 350,
+    "image": "/product/images/burcu-kova-ketcap.jpg"
+  },
+  {
+    "id": "burcu-kova-mayonez",
+    "name": "Kova Mayonez",
+    "brand": "Burcu",
+    "weight": "8 kg",
+    "package_type": "adet",
+    "unit_price_tl": 350,
+    "image": "/product/images/burcu-kova-mayonez.jpg"
+  },
+  {
+    "id": "burcu-mayonez",
+    "name": "Mayonez",
+    "brand": "Burcu",
+    "package_type": "koli",
+    "package_size": 12,
+    "unit_price_tl": 35,
+    "image": "/product/images/burcu-mayonez.jpg"
+  }
+]

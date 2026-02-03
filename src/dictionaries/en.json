@@ -1,0 +1,251 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "products": "Products",
+    "securePayment": "Secure Payment",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "badge": "12 Years of Experience",
+      "title": "Wholesale Food Supply & Export",
+      "subtitle": "Reliable bulk food sourcing from Turkey to the world",
+      "description": "Uras Gıda has been supplying high‑quality food products in bulk to domestic and international wholesalers for over 12 years.",
+      "primaryCta": "Explore Products",
+      "secondaryCta": "Secure Payment"
+    },
+    "trust": {
+      "experience": "12+ years in wholesale food trade",
+      "b2bOnly": "B2B wholesale model – no retail sales",
+      "securePayment": "PayTR 3D Secure payment system",
+      "logistics": "End‑to‑end export logistics from Turkey"
+    },
+    "features": {
+      "title": "Key Advantages for Our Wholesale Partners",
+      "items": [
+        {
+          "title": "Wholesale Food Supply",
+          "description": "Bulk supply of core food categories with consistent quality and volume for your business."
+        },
+        {
+          "title": "Export‑Ready Packaging",
+          "description": "Export‑compliant packaging, palletization and labeling tailored to your market needs."
+        },
+        {
+          "title": "International Logistics",
+          "description": "Road, sea and air freight options with trusted logistics partners and customs coordination."
+        },
+        {
+          "title": "PayTR Secure Payments",
+          "description": "3D Secure payments via PayTR's PCI-DSS Level 1 certified infrastructure. Your card data is never stored on our site."
+        }
+      ]
+    },
+    "sections": {
+      "about": {
+        "title": "Trusted Wholesale Partner in Food Export",
+        "text": "Headquartered in Turkey, Uras Gıda focuses exclusively on B2B wholesale food trade. We work with importers, distributors, cash & carry chains and HoReCa suppliers, offering flexible volumes, competitive pricing and reliable shipment planning."
+      },
+      "howWeWork": {
+        "title": "How We Work",
+        "items": [
+          {
+            "title": "1. Product & Volume Planning",
+            "text": "We define your target products, specifications and loading quantities together with your team."
+          },
+          {
+            "title": "2. Contract & Proforma",
+            "text": "We share technical details, payment conditions and lead times in a clear and transparent way."
+          },
+          {
+            "title": "3. Production & Loading",
+            "text": "Products are prepared, packed and loaded according to export standards and agreed schedules."
+          },
+          {
+            "title": "4. Secure Payment",
+            "text": "We generate a secure payment link so you can complete your payment safely."
+          }
+        ]
+      }
+    },
+    "badges": {
+      "experience": "12 Years of Experience",
+      "secure": "Secure Payment",
+      "b2b": "B2B Only"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "companyInfo": {
+      "title": "Company Information",
+      "name": "URAS GIDA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "country": "Turkey",
+      "address": "TOPÇULAR TOPÇULAR /33, IGDIR"
+    },
+    "cancellation": {
+      "title": "Order Cancellation and Return Policy (B2B)",
+      "description": "Since our sales are conducted within the scope of B2B (legal entity), the right of withdrawal regulated in the Consumer Protection Law No. 6502 does not apply. Return requests for defective or erroneous products must be notified in writing within 3 business days from the delivery date.",
+      "acceptance": "I have read and accept the cancellation and return policy"
+    },
+    "delivery": {
+      "title": "Delivery Policy",
+      "description": "Delivery terms (Incoterms), delivery address, loading date and transportation method are specified in the proforma invoice and order confirmation. Transfer of risk is determined according to the relevant Incoterms rules."
+    },
+    "currency": {
+      "title": "Transaction Currency",
+      "description": "All transactions are processed in Turkish Lira (TRY). International cards will be charged in TRY and converted by the issuing bank."
+    },
+    "importRestrictions": {
+      "title": "Import Restrictions",
+      "description": "Certain products may be subject to import restrictions based on local regulations. Please check with your local customs authority for specific restrictions."
+    },
+    "privacy": {
+      "title": "Privacy Policy (KVKK)",
+      "description": "Your personal data is processed under KVKK for wholesale sales and order processes, payment transactions, invoicing and logistics. For payment processing, your data is shared with PayTR (authorized payment institution). Card information is never collected by our site; all payments are processed through PayTR's PCI-DSS certified secure infrastructure."
+    },
+    "security": {
+      "title": "Payment Security",
+      "description": "Payment transactions are processed through PayTR virtual POS infrastructure. PayTR is a TCMB-licensed and PCI-DSS Level 1 certified payment institution. Card number, CVV, expiry date and similar information is not collected, processed or stored by us. All transactions are protected with 3D Secure protocol."
+    },
+    "legal": {
+      "title": "Legal Compliance",
+      "description": "This site is intended only for B2B (legal entity) wholesale sales; retail sales are not made. Consumer rights under the Consumer Protection Law No. 6502 do not apply to this site. Turkish Law applies and the courts of the Seller's place of residence have jurisdiction."
+    },
+    "eReceipt": {
+      "title": "Electronic Receipt",
+      "description": "After each transaction, an electronic receipt will be sent to your registered email address. You may also request a paper receipt if needed."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to help you with any questions",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message"
+    },
+    "info": {
+      "title": "Customer Service",
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address",
+      "hours": "Working Hours",
+      "hoursValue": "Monday - Friday: 09:00 - 18:00"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Bulk food categories, export‑ready packaging and end‑to‑end logistics for wholesalers and distributors.",
+    "categories": [
+      {
+        "name": "Dry Food & Staples",
+        "description": "Core dry food items supplied in bulk packaging for wholesale distribution.",
+        "examples": [
+          "Legumes and pulses",
+          "Rice and bulgur",
+          "Flour and semolina",
+          "Sugar and salt"
+        ]
+      },
+      {
+        "name": "Oils & Canned Products",
+        "description": "Shelf‑stable products suitable for long‑distance transport and storage.",
+        "examples": [
+          "Edible oils",
+          "Canned vegetables",
+          "Canned tomato products",
+          "Prepared sauces"
+        ]
+      },
+      {
+        "name": "Frozen & Chilled Items",
+        "description": "Temperature‑controlled products for specialized wholesale operations.",
+        "examples": [
+          "Frozen vegetables and fruits",
+          "Frozen bakery items",
+          "Selected chilled food products"
+        ]
+      }
+    ],
+    "services": {
+      "title": "Export‑Focused Service Model",
+      "description": "We design our operations around the needs of importers, wholesalers and foodservice distributors.",
+      "items": [
+        {
+          "title": "Bulk Supply Planning",
+          "text": "Flexible loading plans adapted to your warehouse capacity and sales forecasts."
+        },
+        {
+          "title": "Packaging & Labeling",
+          "text": "Private label options, multilingual labels and export documentation support."
+        },
+        {
+          "title": "Route & Freight Optimization",
+          "text": "We coordinate with trusted carriers to optimize cost, route and transit times."
+        }
+      ]
+    },
+    "cta": {
+      "badge": "B2B Wholesale Only",
+      "title": "Plan Your Next Shipment with Us",
+      "text": "Share your target products, markets and shipment volumes. Our team will prepare a tailored wholesale offer.",
+      "button": "Request Wholesale Offer"
+    }
+  },
+  "securePayment": {
+    "title": "Secure Payment via PayTR",
+    "subtitle": "All card payments are processed through PayTR's 3D Secure Virtual POS infrastructure. No card data is ever collected or stored on our website.",
+    "howItWorks": {
+      "title": "How the Payment Process Works",
+      "steps": [
+        {
+          "title": "1. Agreement on Order Details",
+          "text": "First we agree on product details, quantities, delivery terms and pricing with your sales representative."
+        },
+        {
+          "title": "2. PayTR Payment Link Generation",
+          "text": "Our finance team creates a secure PayTR payment link specific to your order and sends it to you."
+        },
+        {
+          "title": "3. Redirect to PayTR Secure Payment Page",
+          "text": "When you click the payment link, you are redirected to PayTR's PCI-DSS certified secure payment page where you enter your card details."
+        },
+        {
+          "title": "4. 3D Secure Verification",
+          "text": "Your bank verifies the transaction via SMS or mobile confirmation. Payment result is securely communicated by PayTR to both you and us."
+        }
+      ]
+    },
+    "notes": {
+      "title": "Security & Compliance",
+      "items": [
+        "Your card information is never collected, processed, or stored on this website.",
+        "All card data is entered directly into PayTR's PCI-DSS Level 1 certified secure system.",
+        "Payments are protected with 3D Secure protocol and verified by your bank.",
+        "PayTR is a licensed payment institution by the Central Bank of Turkey (TCMB) and supervised by BDDK.",
+        "Payments are transferred to your account the next day with no hidden fees beyond commission."
+      ]
+    },
+    "cta": {
+      "title": "Ready to Complete Your Payment?",
+      "text": "Contact our export and finance team to receive your personalized secure PayTR payment link for your order.",
+      "button": "Request Payment Link"
+    }
+  },
+  "footer": {
+    "description": "Uras Gıda is a wholesale food supplier and exporter based in Turkey, serving domestic and international B2B customers.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy (KVKK)",
+    "distanceSales": "Distance Sales Agreement",
+    "termsOfService": "Terms and Conditions",
+    "cookiePolicy": "Cookie Policy",
+    "returnPolicy": "Return and Cancellation Policy",
+    "copyright": "© 2024 Uras Gıda. All rights reserved."
+  }
+}

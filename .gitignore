@@ -1,0 +1,83 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Testing
+coverage
+
+# Next.js
+.next/
+out/
+
+# Production
+build
+dist
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Cache
+.cache
+.turbo
+.eslintcache
+
+# Package lock (optional - remove if you want to track)
+# package-lock.json
+# yarn.lock
+
+# Temporary files
+tmp*
+*.tmp
+*.temp
+
+# AI assistant artifacts
+.gemini/
+.cursor/
+.claude/
+tmpclaude*
+
+# Yarn
+.yarn/
+.yarnrc.yml
+yarn-error.log
+
+# npm
+.npm/
+
+# Editor directories
+*.sublime-workspace
+*.sublime-project

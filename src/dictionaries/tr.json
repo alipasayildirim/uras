@@ -1,0 +1,251 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "services": "Hizmetler",
+    "products": "Ürünler",
+    "securePayment": "Güvenli Ödeme",
+    "contact": "İletişim"
+  },
+  "home": {
+    "hero": {
+      "badge": "12 Yıllık Deneyim",
+      "title": "Toptan Gıda Tedariki ve İhracat",
+      "subtitle": "Türkiye’den dünyaya güvenilir toptan gıda tedariki",
+      "description": "Uras Gıda olarak 12 yılı aşkın süredir yurt içi ve yurt dışı toptan alıcılara yüksek kaliteli gıda ürünlerini toplu şekilde sunuyoruz.",
+      "primaryCta": "Ürünleri İncele",
+      "secondaryCta": "Güvenli Ödeme"
+    },
+    "trust": {
+      "experience": "Toptan gıda ticaretinde 12+ yıllık tecrübe",
+      "b2bOnly": "Sadece B2B toptan model – perakende satış yoktur",
+      "securePayment": "PayTR 3D Secure güvenli ödeme sistemi",
+      "logistics": "Türkiye çıkışlı uçtan uca ihracat lojistiği"
+    },
+    "features": {
+      "title": "Toptan İş Ortaklarımıza Sunduğumuz Avantajlar",
+      "items": [
+        {
+          "title": "Toptan Gıda Tedariği",
+          "description": "Çekirdek gıda kategorilerinde yüksek hacimli ve istikrarlı tedarik imkânı."
+        },
+        {
+          "title": "İhracata Uygun Paketleme",
+          "description": "İhracat standartlarına uygun paletleme, ambalaj ve etiketleme çözümleri."
+        },
+        {
+          "title": "Uluslararası Lojistik",
+          "description": "Kara, deniz ve hava yolu seçenekleriyle güvenilir lojistik ve gümrük koordinasyonu."
+        },
+        {
+          "title": "PayTR Güvenli Ödemeler",
+          "description": "PayTR'nin PCI-DSS Level 1 sertifikalı altyapısı ile 3D Secure güvenli ödemeler. Kart bilgileriniz sitemizde asla saklanmaz."
+        }
+      ]
+    },
+    "sections": {
+      "about": {
+        "title": "Gıda İhracatında Güvenilir Toptan İş Ortağınız",
+        "text": "Türkiye merkezli Uras Gıda, yalnızca B2B toptan gıda ticaretine odaklanır. İthalatçılar, distribütörler, cash & carry zincirleri ve HoReCa tedarikçileriyle çalışarak esnek yükleme hacimleri, rekabetçi fiyatlar ve güvenilir sevkiyat planlaması sunarız."
+      },
+      "howWeWork": {
+        "title": "Nasıl Çalışıyoruz?",
+        "items": [
+          {
+            "title": "1. Ürün ve Hacim Planlama",
+            "text": "Hedef ürünler, teknik özellikler ve yükleme miktarlarını ekibinizle birlikte netleştiririz."
+          },
+          {
+            "title": "2. Sözleşme ve Proforma",
+            "text": "Ödeme koşulları, termin ve lojistik detaylarını şeffaf şekilde proforma ve sözleşme ile paylaşırız."
+          },
+          {
+            "title": "3. Üretim ve Yükleme",
+            "text": "Ürünler, ihracat standartlarına uygun biçimde hazırlanır, paketlenir ve kararlaştırılan takvime göre yüklenir."
+          },
+          {
+            "title": "4. Güvenli Ödeme",
+            "text": "Siparişinize özel güvenli ödeme linki oluşturulur ve ödemenizi güvenle tamamlarsınız."
+          }
+        ]
+      }
+    },
+    "badges": {
+      "experience": "12 Yıllık Deneyim",
+      "secure": "Güvenli Ödeme",
+      "b2b": "Sadece B2B"
+    }
+  },
+  "about": {
+    "title": "Hakkımızda",
+    "companyInfo": {
+      "title": "İşyeri Bilgileri",
+      "name": "URAS GIDA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+      "country": "Türkiye",
+      "address": "TOPÇULAR TOPÇULAR /33, IĞDIR"
+    },
+    "cancellation": {
+      "title": "Sipariş İptali ve İade Koşulları (B2B)",
+      "description": "Satışlarımız B2B (tüzel kişi) kapsamında gerçekleştirildiğinden, 6502 sayılı Tüketicinin Korunması Hakkında Kanun'da düzenlenen cayma hakkı uygulanmaz. Ayıplı veya hatalı ürünlerde iade talebi, teslimat tarihinden itibaren 3 iş günü içinde yazılı olarak bildirilmelidir.",
+      "acceptance": "İptal ve iade politikasını okudum ve kabul ediyorum"
+    },
+    "delivery": {
+      "title": "Teslimat Politikası",
+      "description": "Teslim şekli (Incoterms), teslimat adresi, yükleme tarihi ve taşıma yöntemi proforma fatura ve sipariş teyidinde belirtilir. Riskin geçişi ilgili Incoterms kurallarına göre belirlenir."
+    },
+    "currency": {
+      "title": "İşlemin Gerçekleştirildiği Para Birimi",
+      "description": "Tüm işlemler Türk Lirası (TRY) üzerinden gerçekleştirilir. Uluslararası kartlar TRY olarak ücretlendirilecek ve kartı veren banka tarafından dönüştürülecektir."
+    },
+    "importRestrictions": {
+      "title": "İthalat Kısıtlamaları",
+      "description": "Bazı ürünler yerel düzenlemelere göre ithalat kısıtlamalarına tabi olabilir. Belirli kısıtlamalar için lütfen yerel gümrük otoritenize danışın."
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası (KVKK)",
+      "description": "Kişisel verileriniz, KVKK kapsamında toptan satış ve sipariş süreçleri, ödeme işlemleri, faturalama ve lojistik süreçleri için işlenmektedir. Ödeme işlemleri için verileriniz PayTR (yetkili ödeme kuruluşu) ile paylaşılır. Kart bilgileri sitemiz tarafından asla toplanmaz; tüm ödemeler PayTR'nin PCI-DSS sertifikalı güvenli altyapısı üzerinden gerçekleştirilir."
+    },
+    "security": {
+      "title": "Ödeme Güvenliği",
+      "description": "Ödeme işlemleri PayTR sanal POS altyapısı üzerinden gerçekleştirilir. PayTR, TCMB lisanslı ve PCI-DSS Level 1 sertifikalı bir ödeme kuruluşudur. Kart numarası, CVV, son kullanma tarihi gibi bilgiler tarafımızca toplanmaz, işlenmez veya saklanmaz. Tüm işlemler 3D Secure protokolü ile korunur."
+    },
+    "legal": {
+      "title": "Yasal Uyumluluk",
+      "description": "Bu site yalnızca B2B (tüzel kişi) toptan satışlara yöneliktir; perakende satış yapılmamaktadır. 6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamındaki tüketici hakları bu site için geçerli değildir. Uyuşmazlıklarda Türk Hukuku ve Satıcının yerleşim yeri mahkemeleri yetkilidir."
+    },
+    "eReceipt": {
+      "title": "E-Satış Belgesi",
+      "description": "Her işlem sonrası kayıtlı e-posta adresinize elektronik satış belgesi gönderilecektir. İsterseniz kağıt ortamda belge de talep edebilirsiniz."
+    }
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Sorularınız için buradayız",
+    "form": {
+      "name": "Ad Soyad",
+      "email": "E-posta Adresi",
+      "phone": "Telefon Numarası",
+      "subject": "Konu",
+      "message": "Mesaj",
+      "submit": "Mesaj Gönder"
+    },
+    "info": {
+      "title": "Müşteri Hizmetleri",
+      "phone": "Telefon",
+      "email": "E-posta",
+      "address": "Adres",
+      "hours": "Çalışma Saatleri",
+      "hoursValue": "Pazartesi - Cuma: 09:00 - 18:00"
+    }
+  },
+  "services": {
+    "title": "Hizmetlerimiz",
+    "subtitle": "Toptan alıcılar ve distribütörler için toplu gıda ürünleri, ihracata uygun paketleme ve uçtan uca lojistik.",
+    "categories": [
+      {
+        "name": "Kuru Gıda ve Bakliyat",
+        "description": "Toptan dağıtım için büyük ambalajlarda temel kuru gıda ürünleri.",
+        "examples": [
+          "Bakliyat ve kuru bakla ürünleri",
+          "Pirinç ve bulgur",
+          "Un ve irmik",
+          "Şeker ve tuz"
+        ]
+      },
+      {
+        "name": "Yağlar ve Konserve Ürünler",
+        "description": "Uzun mesafeli taşıma ve depolamaya uygun, raf ömrü yüksek ürünler.",
+        "examples": [
+          "Bitkisel sıvı yağlar",
+          "Konserve sebze ürünleri",
+          "Konserve domates ve türevleri",
+          "Hazır soslar"
+        ]
+      },
+      {
+        "name": "Dondurulmuş ve Soğuk Ürünler",
+        "description": "Soğuk zincir altyapısına sahip toptancı operasyonlarına yönelik ürünler.",
+        "examples": [
+          "Dondurulmuş sebze ve meyveler",
+          "Dondurulmuş unlu mamuller",
+          "Seçilmiş soğuk gıda ürünleri"
+        ]
+      }
+    ],
+    "services": {
+      "title": "İhracat Odaklı Hizmet Modeli",
+      "description": "Operasyonlarımızı ithalatçılar, toptancılar ve foodservice distribütörlerinin ihtiyaçlarına göre şekillendiriyoruz.",
+      "items": [
+        {
+          "title": "Toplu Tedarik Planlama",
+          "text": "Depo kapasiteniz ve satış projeksiyonlarınıza uygun esnek yükleme planları."
+        },
+        {
+          "title": "Ambalaj ve Etiketleme",
+          "text": "Özel marka (private label) seçenekleri, çok dilli etiketleme ve evrak desteği."
+        },
+        {
+          "title": "Rota ve Nakliye Optimizasyonu",
+          "text": "Güvenilir taşıyıcılarla maliyet, rota ve transit sürelerini optimize ederiz."
+        }
+      ]
+    },
+    "cta": {
+      "badge": "Sadece B2B Toptan",
+      "title": "Bir Sonraki Sevkiyatınızı Birlikte Planlayalım",
+      "text": "Hedef ürünleriniz, pazarlarınız ve sevkiyat hacimlerinizle ilgili bilgileri paylaşın. Ekibimiz size özel toptan teklif hazırlasın.",
+      "button": "Toptan Teklif Talep Et"
+    }
+  },
+  "securePayment": {
+    "title": "PayTR ile Güvenli Ödeme",
+    "subtitle": "Tüm kart ödemeleri PayTR'nin 3D Secure Sanal POS altyapısı üzerinden işlenir. Bu sitede kart bilgileriniz asla toplanmaz veya saklanmaz.",
+    "howItWorks": {
+      "title": "Ödeme Süreci Nasıl İşler?",
+      "steps": [
+        {
+          "title": "1. Sipariş Detaylarının Netleştirilmesi",
+          "text": "Önce satış temsilcinizle birlikte ürün, miktar, teslimat ve fiyat koşulları üzerinde mutabık kalırız."
+        },
+        {
+          "title": "2. PayTR Ödeme Linkinin Oluşturulması",
+          "text": "Finans ekibimiz, siparişinize özel PayTR güvenli ödeme linki oluşturur ve tarafınıza iletir."
+        },
+        {
+          "title": "3. PayTR Güvenli Ödeme Sayfasına Yönlendirme",
+          "text": "Ödeme linkine tıkladığınızda PayTR'nin PCI-DSS sertifikalı güvenli ödeme sayfasına yönlendirilirsiniz ve kart bilgilerinizi buraya girersiniz."
+        },
+        {
+          "title": "4. 3D Secure Doğrulama",
+          "text": "Bankanız SMS veya mobil onay ile işlemi doğrular. Ödeme sonucu PayTR tarafından güvenli şekilde tarafımıza ve size bildirilir."
+        }
+      ]
+    },
+    "notes": {
+      "title": "Güvenlik ve Uyumluluk",
+      "items": [
+        "Kart bilgileriniz asla bu web sitesinde toplanmaz, işlenmez veya saklanmaz.",
+        "Tüm kart verileri doğrudan PayTR'nin PCI-DSS Level 1 sertifikalı güvenli sistemine girilir.",
+        "Ödemeler 3D Secure protokolü ile korunur ve bankanız tarafından onaylanır.",
+        "PayTR, Merkez Bankası (TCMB) lisanslı ve BDDK denetimli bir ödeme kuruluşudur.",
+        "Ödemeleriniz ertesi gün hesabınıza aktarılır, komisyon dışında gizli ücret yoktur."
+      ]
+    },
+    "cta": {
+      "title": "Ödemenizi Tamamlamaya Hazır mısınız?",
+      "text": "Siparişiniz için size özel PayTR güvenli ödeme linkini almak üzere ihracat ve finans ekibimizle iletişime geçin.",
+      "button": "Ödeme Linki Talep Et"
+    }
+  },
+  "footer": {
+    "description": "Uras Gıda, Türkiye merkezli bir toptan gıda tedarikçisi ve ihracatçısı olarak yurt içi ve yurt dışı B2B müşterilere hizmet verir.",
+    "quickLinks": "Hızlı Bağlantılar",
+    "legal": "Yasal",
+    "privacyPolicy": "Gizlilik Politikası (KVKK)",
+    "distanceSales": "Mesafeli Satış Sözleşmesi",
+    "termsOfService": "Kullanım Koşulları",
+    "cookiePolicy": "Çerez Politikası",
+    "returnPolicy": "İade ve İptal Politikası",
+    "copyright": "© 2024 Uras Gıda. Tüm hakları saklıdır."
+  }
+}
